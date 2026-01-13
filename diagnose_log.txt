@@ -1,0 +1,16 @@
+Loading image: C:/Users/Administrator/.gemini/antigravity/brain/09a099c0-b8f7-431a-954c-44dd2fdc6d4b/uploaded_image_1768242941339.png
+Original shape: (347, 1024, 3)
+⚠️ 图片尺寸 (1024x347) 小于 ROI，将使用全图
+Small shape: (87, 256, 3)
+Gold pixels found: 142
+Contours found: 9
+
+--- Contours Analysis ---
+Contour #1:
+  Area: 5.50 (Original scale approx: 88.00)
+  Circularity: 0.2077
+  Mean HSV: H=18.5, S=173.1, V=221.7
+Contour #8:
+  Area: 90.00 (Original scale approx: 1440.00)
+  Circularity: 0.5345
+  Mean HSV: H=21.9, S=188.3, V=249.0

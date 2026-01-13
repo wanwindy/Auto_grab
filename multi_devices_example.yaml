@@ -1,0 +1,44 @@
+# 多设备配置文件
+# 用于配置多个Android设备或模拟器
+
+devices:
+  # 设备1：雷电模拟器
+  - device_id: "emulator-5554"
+    name: "雷电模拟器1"
+    enabled: false
+    config_path: "red_packet_grabber/config.yaml"
+  
+  # 设备2：夜神模拟器
+  - device_id: "127.0.0.1:62001"
+    name: "夜神模拟器1"
+    enabled: false
+    config_path: "red_packet_grabber/config.yaml"
+  
+  # 设备3：MuMu模拟器
+  - device_id: "127.0.0.1:7555"
+    name: "MuMu模拟器1"
+    enabled: false
+    config_path: "red_packet_grabber/config.yaml"
+
+# 全局配置（可选）
+global:
+  # 是否启用设备间通信
+  enable_communication: true
+  
+  # 是否启用负载均衡（智能选择最快响应的设备）
+  enable_load_balancing: false
+  
+  # 是否启用设备健康检查
+  enable_health_check: true
+  
+  # 健康检查间隔（秒）
+  health_check_interval: 30
+  
+  # 设备失败重试次数
+  max_retry_attempts: 3
+  
+  # 是否自动重启失败的设备
+  auto_restart_failed_devices: true
+  
+  # 设备失败后等待时间（秒）
+  failure_wait_time: 60

@@ -1,0 +1,109 @@
+2026-01-12 21:23:36 | INFO     | red_packet_grabber.core.engine:__init__:58 - 核心引擎初始化完成
+2026-01-12 21:23:36 | INFO     | red_packet_grabber.core.engine:start:71 - 正在启动核心引擎...
+2026-01-12 21:23:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 21:23:39 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 21:23:39 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 21:23:40 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 21:23:40 | WARNING  | red_packet_grabber.utils.image_matcher:_preload_templates:63 - 红包模板文件不存在: templates\packet_icon.png
+2026-01-12 21:23:40 | WARNING  | red_packet_grabber.utils.image_matcher:_preload_templates:69 - 开按钮模板文件不存在: templates\open_button.png
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:93 - 图像匹配器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.utils.performance:__init__:32 - 线程池管理器初始化完成，最大工作线程数: 4
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:99 - 线程池已创建，最大工作线程数: 4
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:107 - 通知监听器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:113 - 屏幕监视器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:121 - 监测器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:129 - 自动化操作器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:136 - 无障碍事件监听器初始化完成
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:set_error_callback:476 - 已设置错误回调函数
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:157 - 无障碍事件监听循环已开始
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:start:98 - 无障碍事件监听器已启动
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_红包 (匹配: 红包)
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:_start_accessibility_watcher:215 - 无障碍监听器启动成功
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_领取 (匹配: 领取)
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:143 - 使用无障碍监听模式（极速模式，<20ms延迟）
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_领取红包 (匹配: 领取红包)
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.engine:start:154 - 核心引擎启动成功
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_开 (匹配: 开)
+2026-01-12 21:23:40 | INFO     | __main__:main:141 - ============================================================
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_打开 (匹配: 打开)
+2026-01-12 21:23:40 | INFO     | __main__:main:142 - 引擎已成功启动，正在监听红包事件...
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_领取红包 (匹配: 领取红包)
+2026-01-12 21:23:40 | INFO     | __main__:main:143 - 按 Ctrl+C 停止程序
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_点击领取 (匹配: 点击领取)
+2026-01-12 21:23:40 | INFO     | __main__:main:144 - ============================================================
+2026-01-12 21:23:40 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:172 - 已启动 7 个 watcher 监听器
+2026-01-12 22:30:16 | INFO     | __main__:signal_handler:176 - 收到信号 2，正在退出...
+2026-01-12 22:30:16 | INFO     | __main__:main:153 - 收到停止信号，正在优雅退出...
+2026-01-12 22:30:16 | INFO     | red_packet_grabber.core.engine:stop:168 - 正在停止核心引擎...
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.core.accessibility_watcher:stop:122 - 无障碍事件监听器已停止
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.utils.performance:shutdown:208 - 正在关闭线程池管理器...
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.utils.performance:shutdown:210 - 线程池管理器已关闭
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.utils.adb_helper:disconnect:332 - 设备已断开连接
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.core.engine:cleanup:200 - 资源清理完成
+2026-01-12 22:30:18 | INFO     | red_packet_grabber.core.engine:stop:187 - 核心引擎已停止，运行时间: 4002.1秒， 成功抢红包: 0次
+2026-01-12 22:30:18 | INFO     | __main__:main:158 - 程序已退出
+2026-01-12 22:30:31 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 22:30:33 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 22:30:33 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 22:30:33 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 22:30:33 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 22:34:23 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 22:34:24 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 22:34:24 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 22:34:25 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:157 - 无障碍事件监听循环已开始
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:start:98 - 无障碍事件监听器已启动
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_红包 (匹配: 红包)
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_领取 (匹配: 领取)
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_开 (匹配: 开)
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_打开 (匹配: 打开)
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_领取红包 (匹配: 领取红包)
+2026-01-12 22:34:25 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:172 - 已启动 5 个 watcher 监听器
+2026-01-12 22:35:27 | INFO     | red_packet_grabber.core.accessibility_watcher:stop:122 - 无障碍事件监听器已停止
+2026-01-12 22:57:45 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 22:57:46 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:157 - 无障碍事件监听循环已开始
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:start:98 - 无障碍事件监听器已启动
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_红包 (匹配: 红包)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_领取 (匹配: 领取)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_开 (匹配: 开)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_打开 (匹配: 打开)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_领取红包 (匹配: 领取红包)
+2026-01-12 22:57:46 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:172 - 已启动 5 个 watcher 监听器
+2026-01-12 23:02:37 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 23:02:38 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:157 - 无障碍事件监听循环已开始
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:start:98 - 无障碍事件监听器已启动
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_红包 (匹配: 红包)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_packet_watcher:264 - 已注册红包监听器: packet_领取 (匹配: 领取)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_开 (匹配: 开)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_打开 (匹配: 打开)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_setup_button_watcher:332 - 已注册开按钮监听器: button_领取红包 (匹配: 领取红包)
+2026-01-12 23:02:38 | INFO     | red_packet_grabber.core.accessibility_watcher:_watch_loop:172 - 已启动 5 个 watcher 监听器
+2026-01-12 23:03:42 | INFO     | red_packet_grabber.core.accessibility_watcher:stop:122 - 无障碍事件监听器已停止
+2026-01-12 23:18:35 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 23:18:35 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 23:18:35 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 23:18:36 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 23:18:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 23:32:18 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 23:32:18 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 23:32:19 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 23:32:19 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 23:32:19 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-12 23:32:19 | INFO     | red_packet_grabber.core.accessibility_poller:_poll_loop:80 - Polling loop started
+2026-01-12 23:32:19 | INFO     | red_packet_grabber.core.accessibility_poller:start:63 - Accessibility poller started (interval: 1000.0ms)
+2026-01-12 23:33:19 | INFO     | red_packet_grabber.core.accessibility_poller:stop:77 - Accessibility poller stopped
+2026-01-12 23:34:05 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-12 23:34:06 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-12 23:34:06 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-12 23:34:07 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-12 23:34:07 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功

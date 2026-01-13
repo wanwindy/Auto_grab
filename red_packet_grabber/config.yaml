@@ -1,0 +1,162 @@
+# 设备配置
+device:
+  device_id: "127.0.0.1:5555"
+  max_reconnect: 5
+  connect_timeout: 10
+
+# ============================================
+# 直接聊天窗口监控配置（超极速方案）⚡⚡⚡
+# ============================================
+direct_chat_monitor:
+  # 是否启用
+  enable: true
+  
+  # 聊天窗口ROI（基于P4截图）
+  chat_window_roi:
+    x_min: 50       # 左边距
+    y_min: 600      # 上边距（屏幕中部）
+    x_max: 630      # 右边距  
+    y_max: 1800     # 下边距（接近底部）
+  
+  # 扫描间隔（极速扫描）⚡
+  scan_interval: 0.02  # 20ms = 每秒50次扫描
+  
+  # 下采样因子（极限优化）⚡
+  downsample_factor: 0.0625  # 1/16 = 速度提升256倍
+
+# 事件驱动 + 快速像素分析配置（备用方案）
+event_pixel_detector:
+  enable: false  # 禁用，使用direct_chat_monitor
+  
+  event_monitor:
+    check_interval: 0.01
+    sample_points_coords:
+      - [180, 30]
+      - [180, 100]
+      - [270, 30]
+      - [270, 100]
+    red_threshold: 3
+  
+  pixel_detector:
+    roi:
+      x_min: 80
+      y_min: 300
+      x_max: 350
+      y_max: 600
+    downsample_factor: 0.125
+    red_packet_color:
+      r_min: 200
+      r_max: 255
+      g_min: 50
+      g_max: 150
+      b_min: 150
+      b_max: 255
+    open_button_color:
+      r_min: 200
+      r_max: 255
+      g_min: 150
+      g_max: 220
+      b_min: 100
+      b_max: 150
+    max_detection_time: 50
+  
+  chat_entrance:
+    x: 42
+    y: 573
+  
+  interface_load_delay: 0.15
+  auto_return: true
+
+# 监测配置
+monitor:
+  enable_notification: false
+  enable_screen_scan: false
+  scan_interval: 0.2
+  dedup_window: 2.0
+  check_interval: 0.5
+  adaptive_scan: true
+
+# 无障碍监听配置
+accessibility_monitor:
+  enable: false
+  package_name: "com.wodi.who"
+  packet_keywords:
+    - "红包"
+    - "领取"
+  button_keywords:
+    - "开"
+    - "打开"
+  check_interval: 1.0
+  fallback_to_scan: false
+  min_event_interval: 0.1
+
+# 坐标检测器配置
+coordinate_detector:
+  enable: false
+
+# 图像配置
+image:
+  packet_template: "templates/packet_icon.png"
+  open_button_template: "templates/open_button.png"
+  match_threshold: 0.8
+  open_button_threshold: 0.85
+  enable_multi_scale: true
+  scale_factors: [0.8, 1.0, 1.2]
+
+# 坐标配置
+coordinates:
+  chat_entrance_positions:
+    - name: "聊天入口-左下"
+      x: 42
+      y: 573
+      priority: 1
+  
+  red_packet_positions:
+    - name: "红包位置1"
+      x: 320
+      y: 370
+      priority: 1
+  
+  back_button_position:
+    x: 30
+    y: 50
+  
+  packet_fallback:
+    enabled: false
+    x: 540
+    y: 960
+  
+  open_button_fallback:
+    enabled: false
+    x: 540
+    y: 1400
+  
+  click_offset:
+    x: 0
+    y: 0
+
+# 性能配置
+performance:
+  use_fast_click: true
+  max_workers: 4
+  preload_images: false
+  screenshot_cache_size: 3
+  image_match_timeout: 500
+  operation_timeout: 5
+
+# 日志配置
+logging:
+  level: "INFO"
+  
+  console:
+    enabled: true
+    format: "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>"
+  
+  file:
+    enabled: true
+    path: "logs/red_packet_grabber_{time:YYYY-MM-DD}.log"
+    rotation: "1 day"
+    retention: "7 days"
+    format: "{time:YYYY-MM-DD HH:mm:ss} | {level: <8} | {name}:{function}:{line} - {message}"
+  
+  log_image_match: false

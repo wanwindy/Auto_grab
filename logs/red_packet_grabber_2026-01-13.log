@@ -1,0 +1,232 @@
+2026-01-13 00:23:28 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 00:23:29 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 00:23:29 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 00:23:30 | WARNING  | red_packet_grabber.utils.adb_helper:_get_input_device:99 - 获取触摸设备失败，使用默认值: 'ShellResponse' object has no attribute 'strip'
+2026-01-13 00:23:30 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 00:23:39 | INFO     | red_packet_grabber.utils.chat_area_monitor:__init__:54 - 聊天区域监控器初始化完成，采样点数: 4
+2026-01-13 00:31:49 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 00:31:50 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 00:31:50 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 00:31:50 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 00:31:59 | INFO     | red_packet_grabber.utils.chat_area_monitor:__init__:54 - 聊天区域监控器初始化完成，采样点数: 4
+2026-01-13 00:31:59 | INFO     | red_packet_grabber.utils.fast_pixel_detector:__init__:78 - 快速像素检测器初始化完成，ROI: (80, 300, 350, 600), 下采样: 0.125
+2026-01-13 00:32:55 | INFO     | red_packet_grabber.utils.chat_area_monitor:__init__:54 - 聊天区域监控器初始化完成，采样点数: 4
+2026-01-13 00:32:55 | INFO     | red_packet_grabber.utils.fast_pixel_detector:__init__:78 - 快速像素检测器初始化完成，ROI: (80, 300, 350, 600), 下采样: 0.125
+2026-01-13 00:32:55 | INFO     | red_packet_grabber.core.event_pixel_detector:__init__:67 - 事件像素检测器初始化完成
+2026-01-13 00:32:55 | INFO     | red_packet_grabber.core.event_pixel_detector:_detection_loop:113 - 事件像素检测循环已开始
+2026-01-13 00:32:55 | INFO     | red_packet_grabber.core.event_pixel_detector:start:91 - 事件像素检测器已启动
+2026-01-13 00:33:31 | ERROR    | red_packet_grabber.core.event_pixel_detector:_detection_loop:145 - 检测循环发生错误: 
+2026-01-13 00:33:46 | ERROR    | red_packet_grabber.core.event_pixel_detector:_detection_loop:145 - 检测循环发生错误: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2026-01-13 00:33:49 | ERROR    | red_packet_grabber.utils.adb_helper:is_connected:117 - 设备连接检查失败: device '127.0.0.1:5555' not found
+2026-01-13 00:33:49 | WARNING  | red_packet_grabber.core.event_pixel_detector:_detection_loop:119 - 设备未连接，等待重新连接...
+2026-01-13 00:33:51 | WARNING  | red_packet_grabber.core.event_pixel_detector:_detection_loop:119 - 设备未连接，等待重新连接...
+2026-01-13 00:33:53 | WARNING  | red_packet_grabber.core.event_pixel_detector:_detection_loop:119 - 设备未连接，等待重新连接...
+2026-01-13 00:33:55 | WARNING  | red_packet_grabber.core.event_pixel_detector:_detection_loop:119 - 设备未连接，等待重新连接...
+2026-01-13 00:33:57 | INFO     | red_packet_grabber.core.event_pixel_detector:stop:109 - 事件像素检测器已停止
+2026-01-13 00:34:09 | INFO     | red_packet_grabber.utils.adb_helper:disconnect:368 - 设备已断开连接
+2026-01-13 00:36:49 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 00:36:51 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 00:36:52 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 00:36:52 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 00:37:05 | INFO     | red_packet_grabber.utils.chat_area_monitor:__init__:54 - 聊天区域监控器初始化完成，采样点数: 4
+2026-01-13 00:37:06 | INFO     | red_packet_grabber.utils.fast_pixel_detector:__init__:78 - 快速像素检测器初始化完成，ROI: (80, 300, 350, 600), 下采样: 0.125
+2026-01-13 00:38:14 | INFO     | red_packet_grabber.utils.chat_area_monitor:__init__:54 - 聊天区域监控器初始化完成，采样点数: 4
+2026-01-13 00:38:14 | INFO     | red_packet_grabber.utils.fast_pixel_detector:__init__:78 - 快速像素检测器初始化完成，ROI: (80, 300, 350, 600), 下采样: 0.125
+2026-01-13 00:38:14 | INFO     | red_packet_grabber.core.event_pixel_detector:__init__:67 - 事件像素检测器初始化完成
+2026-01-13 00:38:14 | INFO     | red_packet_grabber.core.event_pixel_detector:_detection_loop:113 - 事件像素检测循环已开始
+2026-01-13 00:38:14 | INFO     | red_packet_grabber.core.event_pixel_detector:start:91 - 事件像素检测器已启动
+2026-01-13 00:38:52 | INFO     | red_packet_grabber.core.event_pixel_detector:stop:109 - 事件像素检测器已停止
+2026-01-13 00:38:56 | INFO     | red_packet_grabber.utils.adb_helper:disconnect:368 - 设备已断开连接
+2026-01-13 00:55:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 00:55:39 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 00:55:39 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 00:55:39 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 00:55:39 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:61 - 超极速监控器初始化 | ROI: (50,600)-(630,1800) | 下采样: 0.0625 | 扫描间隔: 20ms
+2026-01-13 00:55:56 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 00:55:56 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 00:55:57 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(303,1238) | 耗时:951.1ms
+2026-01-13 00:55:57 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 1
+2026-01-13 00:55:58 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(335,1254) | 耗时:596.6ms
+2026-01-13 00:55:58 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 2
+2026-01-13 00:55:59 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(418,1112) | 耗时:659.1ms
+2026-01-13 00:55:59 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 3
+2026-01-13 00:56:00 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(340,1267) | 耗时:539.3ms
+2026-01-13 00:56:00 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 4
+2026-01-13 00:56:26 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(305,1238) | 耗时:552.6ms
+2026-01-13 00:56:26 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 5
+2026-01-13 00:56:27 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(371,1243) | 耗时:731.2ms
+2026-01-13 00:56:27 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 6
+2026-01-13 00:56:29 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(364,1252) | 耗时:539.8ms
+2026-01-13 00:56:29 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 7
+2026-01-13 00:56:41 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(463,1025) | 耗时:601.7ms
+2026-01-13 00:56:41 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 8
+2026-01-13 00:56:48 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(370,1144) | 耗时:610.5ms
+2026-01-13 00:56:49 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 9
+2026-01-13 00:56:49 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(342,1059) | 耗时:576.4ms
+2026-01-13 00:56:49 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 10
+2026-01-13 00:56:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(322,1032) | 耗时:664.5ms
+2026-01-13 00:56:50 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 11
+2026-01-13 00:56:51 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(290,1026) | 耗时:630.4ms
+2026-01-13 00:56:51 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 12
+2026-01-13 00:56:52 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(274,1096) | 耗时:563.6ms
+2026-01-13 00:56:52 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 13
+2026-01-13 00:56:53 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:133 - ⚡ 红包！位置:(331,1258) | 耗时:733.1ms
+2026-01-13 00:56:53 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 14
+2026-01-13 01:01:17 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:01:18 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:01:18 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:01:18 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:01:18 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:65 - 监控器初始化（修复版） | ROI: (50,600)-(630,1800)
+2026-01-13 01:01:33 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:01:33 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:08:19 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:08:20 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:08:20 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:08:21 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:08:21 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:65 - 金色按钮检测器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 01:08:28 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:08:28 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:13:47 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:13:48 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:13:48 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:13:48 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:13:48 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:69 - 金色按钮检测器初始化（调试版） | ROI: (50,600)-(630,1800) | 下采样: 0.25
+2026-01-13 01:13:51 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:13:51 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:13:57 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:172 - ⚡ 金色按钮！位置:(454,1156) | 面积:3584 | 圆形度:0.89 | 耗时:704.4ms
+2026-01-13 01:13:57 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 1
+2026-01-13 01:13:58 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:172 - ⚡ 金色按钮！位置:(454,1512) | 面积:2048 | 圆形度:0.60 | 耗时:791.3ms
+2026-01-13 01:13:58 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 2
+2026-01-13 01:14:00 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:172 - ⚡ 金色按钮！位置:(614,652) | 面积:680 | 圆形度:0.52 | 耗时:578.9ms
+2026-01-13 01:14:00 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 3
+2026-01-13 01:14:05 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:172 - ⚡ 金色按钮！位置:(454,1408) | 面积:3560 | 圆形度:0.86 | 耗时:948.2ms
+2026-01-13 01:14:05 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 4
+2026-01-13 01:14:17 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:172 - ⚡ 金色按钮！位置:(410,1504) | 面积:3024 | 圆形度:0.69 | 耗时:552.7ms
+2026-01-13 01:14:17 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 5
+2026-01-13 01:16:41 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:16:42 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:16:42 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:16:43 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:16:43 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:70 - 两阶段精确检测器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 01:16:46 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:16:46 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:18:10 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:18:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:18:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:18:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:18:11 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:70 - 两阶段精确检测器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 01:18:13 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:18:13 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:36:25 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:36:26 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.android.launcher3', 'displayHeight': 1080, 'displayRotation': 0, 'displaySizeDpX': 1097, 'displaySizeDpY': 617, 'displayWidth': 1920, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': True}
+2026-01-13 01:36:26 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1920, 1080)
+2026-01-13 01:36:26 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:36:26 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:70 - 两阶段精确检测器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 01:37:47 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:37:47 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 01:48:54 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:48:56 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:48:56 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:48:56 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:52:03 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:52:03 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:52:04 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:52:04 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:52:58 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:52:59 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:52:59 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:52:59 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:53:08 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 01:53:09 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 01:53:09 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 01:53:09 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 01:53:09 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:70 - 两阶段精确检测器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 01:53:11 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 01:53:11 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 02:00:10 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 02:00:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 02:00:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 02:00:11 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 02:00:11 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:66 - 两阶段精确检测器初始化（红色+金色） | ROI: (50,600)-(630,1800)
+2026-01-13 02:00:16 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 02:00:16 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 02:03:16 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 02:03:17 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 02:03:17 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 02:03:17 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 02:03:17 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:50 - 金色按钮监控器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 02:03:20 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 02:03:20 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 02:03:27 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#20 | 金色像素: 166
+2026-01-13 02:03:33 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#40 | 金色像素: 270
+2026-01-13 02:03:40 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#60 | 金色像素: 212
+2026-01-13 02:03:47 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#80 | 金色像素: 210
+2026-01-13 02:03:53 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#100 | 金色像素: 297
+2026-01-13 02:04:00 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#120 | 金色像素: 279
+2026-01-13 02:04:07 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#140 | 金色像素: 284
+2026-01-13 02:34:35 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 02:34:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 02:34:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 02:34:36 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 02:34:36 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:50 - 金色按钮监控器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 02:34:38 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 02:34:38 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 02:34:44 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#20 | 金色像素: 317
+2026-01-13 02:34:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#40 | 金色像素: 182
+2026-01-13 02:34:57 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#60 | 金色像素: 263
+2026-01-13 02:35:03 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#80 | 金色像素: 161
+2026-01-13 02:35:10 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#100 | 金色像素: 315
+2026-01-13 02:35:17 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:81 - 扫描#120 | 金色像素: 401
+2026-01-13 02:35:18 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:149 - ⚡ 金色按钮！位置:(350,624) | 面积:624 | 圆形度:0.35 | 耗时:431.1ms
+2026-01-13 02:35:18 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 1
+2026-01-13 02:37:40 | INFO     | red_packet_grabber.utils.adb_helper:connect:47 - 尝试连接设备: 127.0.0.1:5555 (尝试 1/5)
+2026-01-13 02:37:40 | INFO     | red_packet_grabber.utils.adb_helper:connect:53 - 设备信息: {'currentPackageName': 'com.wodi.who', 'displayHeight': 1920, 'displayRotation': 3, 'displaySizeDpX': 617, 'displaySizeDpY': 1097, 'displayWidth': 1080, 'productName': '2211133C', 'screenOn': True, 'sdkInt': 28, 'naturalOrientation': False}
+2026-01-13 02:37:40 | INFO     | red_packet_grabber.utils.adb_helper:connect:57 - 屏幕尺寸: (1080, 1920)
+2026-01-13 02:37:41 | INFO     | red_packet_grabber.utils.adb_helper:connect:63 - 设备连接成功
+2026-01-13 02:37:41 | INFO     | red_packet_grabber.core.direct_chat_monitor:__init__:53 - 金色按钮监控器初始化 | ROI: (50,600)-(630,1800)
+2026-01-13 02:37:43 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:85 - 开始监控聊天窗口...
+2026-01-13 02:37:43 | INFO     | red_packet_grabber.core.fast_grab_engine:start:58 - 🚀 超快抢红包引擎已启动！
+2026-01-13 02:37:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#20 | 金色像素: 189
+2026-01-13 02:37:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(189)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:37:56 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#40 | 金色像素: 208
+2026-01-13 02:37:56 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(208)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:03 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#60 | 金色像素: 265
+2026-01-13 02:38:03 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(265)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:09 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#80 | 金色像素: 250
+2026-01-13 02:38:09 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(250)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:09 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(562,744) | 面积:4632 | 圆形度:0.46 | 耗时:453.9ms
+2026-01-13 02:38:09 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 1
+2026-01-13 02:38:10 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(334,744) | 面积:5016 | 圆形度:0.38 | 耗时:431.7ms
+2026-01-13 02:38:10 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 2
+2026-01-13 02:38:11 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(98,744) | 面积:3880 | 圆形度:0.40 | 耗时:453.1ms
+2026-01-13 02:38:11 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 3
+2026-01-13 02:38:12 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(606,744) | 面积:2512 | 圆形度:0.35 | 耗时:373.5ms
+2026-01-13 02:38:12 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 4
+2026-01-13 02:38:13 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(422,744) | 面积:3904 | 圆形度:0.52 | 耗时:397.9ms
+2026-01-13 02:38:13 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 5
+2026-01-13 02:38:13 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(206,744) | 面积:3624 | 圆形度:0.49 | 耗时:370.2ms
+2026-01-13 02:38:13 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 6
+2026-01-13 02:38:18 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#100 | 金色像素: 199
+2026-01-13 02:38:18 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(199)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:23 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#120 | 金色像素: 195
+2026-01-13 02:38:23 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(195)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:29 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(218,784) | 面积:648 | 圆形度:0.69 | 耗时:404.0ms
+2026-01-13 02:38:29 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 7
+2026-01-13 02:38:30 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(230,788) | 面积:728 | 圆形度:0.80 | 耗时:430.6ms
+2026-01-13 02:38:30 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 8
+2026-01-13 02:38:31 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#140 | 金色像素: 186
+2026-01-13 02:38:31 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(186)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:36 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(270,1224) | 面积:504 | 圆形度:0.52 | 耗时:421.0ms
+2026-01-13 02:38:36 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 9
+2026-01-13 02:38:37 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#160 | 金色像素: 138
+2026-01-13 02:38:37 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(138)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:38 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(266,748) | 面积:672 | 圆形度:0.43 | 耗时:392.5ms
+2026-01-13 02:38:38 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 10
+2026-01-13 02:38:44 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#180 | 金色像素: 144
+2026-01-13 02:38:44 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(144)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:87 - 扫描#200 | 金色像素: 131
+2026-01-13 02:38:50 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:128 - 有金色像素(131)但未检测到按钮。可能原因：面积或形状不符。
+2026-01-13 02:38:54 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(270,1224) | 面积:496 | 圆形度:0.46 | 耗时:404.0ms
+2026-01-13 02:38:54 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 11
+2026-01-13 02:38:55 | INFO     | red_packet_grabber.core.direct_chat_monitor:detect_and_click:157 - ⚡ 金色按钮！位置:(246,1268) | 面积:648 | 圆形度:0.71 | 耗时:487.7ms
+2026-01-13 02:38:55 | INFO     | red_packet_grabber.core.fast_grab_engine:_grab_loop:100 - ✅ 成功抢到红包！总计: 12
